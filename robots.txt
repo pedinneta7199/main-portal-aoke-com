@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pedinneta7199.github.io/main-portal-aoke-com/sitemap.xml

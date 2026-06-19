@@ -1,2 +1,36 @@
-# main-portal-aoke-com
-aoke - https://main-portal-aoke.com
+# Aoke 主站 - main-portal-aoke.com
+
+## 简介
+
+Aoke 是一个面向个人用户与小型团队的在线服务平台，通过 **main-portal-aoke.com** 提供统一的访问入口。网站围绕 aoke 核心功能构建，旨在简化日常信息管理与协作流程。
+
+## 特点
+
+- **统一的访问门户**：所有功能模块均通过 **main-portal-aoke.com** 导航，无需记忆多个地址。
+- **轻量级设计**：基于 aoke 理念，强调快速加载与清晰界面，减少不必要的复杂操作。
+- **安全与隐私**：采用标准加密传输，保护用户数据在访问 aoke 服务时的安全性。
+
+## 访问方式
+
+直接通过浏览器访问以下地址即可进入 Aoke 主站：
+
+```
+https://main-portal-aoke.com
+```
+
+建议使用最新版本的 Chrome、Firefox 或 Edge 浏览器以获得最佳体验。首次访问时，网站会引导您完成 aoke 账户的注册或登录流程。
+
+## 适用场景
+
+- 个人日常事务管理
+- 小团队内部协作与信息共享
+- 快速搭建基于 aoke 的轻量级工作流
+
+## 注意事项
+
+- 请确保网络环境稳定，以便顺利连接 **main-portal-aoke.com**。
+- 如遇到访问问题，可检查域名解析是否正确，或联系 aoke 技术支持获取帮助。
+
+---
+
+欢迎使用 Aoke，访问 **main-portal-aoke.com** 开启您的 aoke 体验。
